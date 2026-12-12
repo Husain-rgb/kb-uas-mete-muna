@@ -28,7 +28,7 @@ HARGA = {
     'rentang_tengah': 'Rp12.000 - Rp15.000 per kg (batas bawah saat hujan)',
     'rentang_bawah': 'Rp7.000 - Rp10.000 per kg (batas bawah saat hujan)',
 }
-SUMBER_HARGA = ('Estimasi dari pengepul di Muna, TANGGAL. '
+SUMBER_HARGA = ('Estimasi dari pengepul di Muna, TANGGAL 9 Desember 2026. '
                 'Berlaku sekitar 1-2 hari, setelah itu dapat berubah.')
 
 def fitur(img_bgr):
