@@ -1,0 +1,6 @@
+streamlit
+catboost
+numpy
+pillow
+opencv-python-headless
+scikit-image
