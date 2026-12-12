@@ -24,11 +24,12 @@ ATURAN = [
 
 # Isi dari pengepul atau dinas, lengkap dengan tanggal dan sumber.
 HARGA = {
-    'rentang_atas': 'belum diisi (estimasi)',
-    'rentang_tengah': 'belum diisi (estimasi)',
-    'rentang_bawah': 'belum diisi (estimasi)',
+    'rentang_atas': 'Rp19.000 - Rp22.000 per kg (batas bawah saat hujan)',
+    'rentang_tengah': 'Rp12.000 - Rp15.000 per kg (batas bawah saat hujan)',
+    'rentang_bawah': 'Rp7.000 - Rp10.000 per kg (batas bawah saat hujan)',
 }
-
+SUMBER_HARGA = ('Estimasi dari pengepul di Muna, TANGGAL. '
+                'Berlaku sekitar 1-2 hari, setelah itu dapat berubah.')
 
 def fitur(img_bgr):
     img = cv2.resize(img_bgr, (256, 256))
@@ -119,3 +120,4 @@ if file:
     st.warning('Hanya menilai ciri visual. Kadar air dan rendemen tidak '
                'terlihat di foto. Harga berupa estimasi, bukan keputusan '
                'transaksi.')
+    st.caption(SUMBER_HARGA)
