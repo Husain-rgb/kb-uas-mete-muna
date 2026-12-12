@@ -122,9 +122,8 @@ if file:
                'transaksi.')
     st.caption(SUMBER_HARGA)
 
-
     proba = muat_model().predict_proba(np.array([fitur(bgr)]))[0]
-       if proba.max() < 0.7:
-              st.error('Peluang tertinggi di bawah 0,7. Foto mungkin bukan gelondong '
+    if proba.max() < 0.7:
+        st.error('Peluang tertinggi di bawah 0,7. Foto mungkin bukan gelondong '
                  'atau tidak sesuai panduan (satu gelondong, dari atas, latar '
                  'polos). Hasil di bawah tidak dapat diandalkan; periksa manual.')
